@@ -5,30 +5,30 @@
 .build{animation:cycle 13s ease-in-out infinite}@keyframes cycle{0%{opacity:0}10%{opacity:1}80%{opacity:1}90%{opacity:0}100%{opacity:0}}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style></defs>
-  <rect width="1280" height="320" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
-  <g class="build"><text x="40" y="40" font-family="ui-monospace,monospace" font-size="16" fill="#7A5E5A">git log --graph --oneline</text><g class="commit" style="animation-delay:0.40s">
-      <circle cx="48" cy="70" r="6" fill="#E1141A"/>
-      <line x1="48" y1="76" x2="48" y2="119" stroke="#EAD3CC" stroke-width="2"/>
-      <text x="72" y="64" font-family="ui-monospace,monospace" font-size="14" fill="#7A5E5A">18f15a3 (HEAD -> main)</text>
-      <text x="72" y="86" font-family="ui-monospace,monospace" font-size="18" fill="#1E0B0C">Started the GitHub journey</text>
-      <text x="1100" y="76" font-family="ui-monospace,monospace" font-size="14" fill="#7A5E5A" text-anchor="end">2026-12-27</text>
+  <rect width="1280" height="320" rx="12" fill="#F0F4F8" stroke="#D1D9E6" stroke-width="1"/>
+  <g class="build"><text x="40" y="40" font-family="ui-monospace,monospace" font-size="16" fill="#5A6A7A">git log --graph --oneline</text><g class="commit" style="animation-delay:0.40s">
+      <circle cx="48" cy="70" r="6" fill="#0066CC"/>
+      <line x1="48" y1="76" x2="48" y2="119" stroke="#D1D9E6" stroke-width="2"/>
+      <text x="72" y="64" font-family="ui-monospace,monospace" font-size="14" fill="#5A6A7A">18f15a3 (HEAD -> main)</text>
+      <text x="72" y="86" font-family="ui-monospace,monospace" font-size="18" fill="#0A0E17">Started the GitHub journey</text>
+      <text x="1100" y="76" font-family="ui-monospace,monospace" font-size="14" fill="#5A6A7A" text-anchor="end">2026-12-27</text>
     </g><g class="commit" style="animation-delay:0.75s">
-      <circle cx="48" cy="125" r="6" fill="#E1141A"/>
-      <line x1="48" y1="131" x2="48" y2="174" stroke="#EAD3CC" stroke-width="2"/>
-      <text x="72" y="119" font-family="ui-monospace,monospace" font-size="14" fill="#7A5E5A">1d5f299</text>
-      <text x="72" y="141" font-family="ui-monospace,monospace" font-size="18" fill="#1E0B0C">Looking forward to discovering the world&apos;s mysteries</text>
-      <text x="1100" y="131" font-family="ui-monospace,monospace" font-size="14" fill="#7A5E5A" text-anchor="end">2026-12-28</text>
+      <circle cx="48" cy="125" r="6" fill="#0066CC"/>
+      <line x1="48" y1="131" x2="48" y2="174" stroke="#D1D9E6" stroke-width="2"/>
+      <text x="72" y="119" font-family="ui-monospace,monospace" font-size="14" fill="#5A6A7A">1d5f299</text>
+      <text x="72" y="141" font-family="ui-monospace,monospace" font-size="18" fill="#0A0E17">Looking forward to discovering the world&apos;s mysteries</text>
+      <text x="1100" y="131" font-family="ui-monospace,monospace" font-size="14" fill="#5A6A7A" text-anchor="end">2026-12-28</text>
     </g><g class="commit" style="animation-delay:1.10s">
-      <circle cx="48" cy="180" r="6" fill="#E1141A"/>
-      <line x1="48" y1="186" x2="48" y2="229" stroke="#EAD3CC" stroke-width="2"/>
-      <text x="72" y="174" font-family="ui-monospace,monospace" font-size="14" fill="#7A5E5A">85419d1</text>
-      <text x="72" y="196" font-family="ui-monospace,monospace" font-size="18" fill="#1E0B0C">Building first projects and learning new skills</text>
-      <text x="1100" y="186" font-family="ui-monospace,monospace" font-size="14" fill="#7A5E5A" text-anchor="end">2026-12-30</text>
+      <circle cx="48" cy="180" r="6" fill="#0066CC"/>
+      <line x1="48" y1="186" x2="48" y2="229" stroke="#D1D9E6" stroke-width="2"/>
+      <text x="72" y="174" font-family="ui-monospace,monospace" font-size="14" fill="#5A6A7A">85419d1</text>
+      <text x="72" y="196" font-family="ui-monospace,monospace" font-size="18" fill="#0A0E17">Building first projects and learning new skills</text>
+      <text x="1100" y="186" font-family="ui-monospace,monospace" font-size="14" fill="#5A6A7A" text-anchor="end">2026-12-30</text>
     </g><g class="commit" style="animation-delay:1.45s">
-      <circle cx="48" cy="235" r="6" fill="#E1141A"/>
+      <circle cx="48" cy="235" r="6" fill="#0066CC"/>
       
-      <text x="72" y="229" font-family="ui-monospace,monospace" font-size="14" fill="#7A5E5A">681eec5</text>
-      <text x="72" y="251" font-family="ui-monospace,monospace" font-size="18" fill="#1E0B0C">Exploring tech, ideas, and whatever comes next</text>
-      <text x="1100" y="241" font-family="ui-monospace,monospace" font-size="14" fill="#7A5E5A" text-anchor="end">2026-12-31</text>
+      <text x="72" y="229" font-family="ui-monospace,monospace" font-size="14" fill="#5A6A7A">681eec5</text>
+      <text x="72" y="251" font-family="ui-monospace,monospace" font-size="18" fill="#0A0E17">Exploring tech, ideas, and whatever comes next</text>
+      <text x="1100" y="241" font-family="ui-monospace,monospace" font-size="14" fill="#5A6A7A" text-anchor="end">2026-12-31</text>
     </g></g>
 </svg>
