@@ -1,79 +1,75 @@
 {
-  "username": "techmelify",
-  "shortName": "MELINA",
-  "role": "Cybersecurity engineer & builder of detection tools",
-  "location": "Greece",
+  "username": "ashmeetsinghcool",
+  "shortName": "ASHMEET",
+  "role": "Explorer of mysteries & builder of cool things",
+  "location": "India",
   "about": [
     {
-      "message": "Building vigil-tde – real-time threat detection engine",
-      "date": "2026-12-26"
-    },
-    {
-      "message": "Shipping cybersecurity-projects (70 original labs)",
-      "date": "2026-11-20"
-    },
-    {
-      "message": "Launched grand-line-casino (One Piece play-money casino)",
-      "date": "2026-12-11"
-    },
-    {
       "message": "Started the GitHub journey",
-      "date": "2026-09-09"
+      "date": "2026-12-27"
+    },
+    {
+      "message": "Looking forward to discovering the world's mysteries",
+      "date": "2026-12-28"
+    },
+    {
+      "message": "Building first projects and learning new skills",
+      "date": "2026-12-30"
+    },
+    {
+      "message": "Exploring tech, ideas, and whatever comes next",
+      "date": "2026-12-31"
     }
   ],
   "stack": [
     "Python",
     "JavaScript",
-    "FastAPI",
-    "Docker",
     "Linux",
     "Git",
-    "Wireshark",
-    "Elasticsearch",
-    "Ubuntu",
-    "YAML",
-    "PostgreSQL",
-    "Nginx",
-    "Kubernetes",
-    "Go",
-    "Rust",
-    "GitHub"
+    "HTML",
+    "CSS",
+    "Bash",
+    "Docker",
+    "SQL",
+    "React",
+    "Node.js",
+    "YAML"
   ],
   "projects": [
     {
-      "name": "vigil-tde",
-      "url": "https://github.com/techmelify/vigil-tde",
-      "description": "Real-time Threat Detection Engine with YAML rules",
+      "name": "first-project",
+      "url": "https://github.com/ashmeetsinghcool",
+      "description": "First experiments and learning projects",
       "language": "Python",
-      "tags": ["siem", "detection", "fastapi"]
+      "tags": ["learning", "experiments", "fun"]
     },
     {
-      "name": "cybersecurity-projects",
-      "url": "https://github.com/techmelify/cybersecurity-projects",
-      "description": "70 original cybersecurity labs built in tier order",
-      "language": "Python",
-      "tags": ["labs", "security", "learning"]
-    },
-    {
-      "name": "grand-line-casino",
-      "url": "https://github.com/techmelify/grand-line-casino",
-      "description": "One Piece play-money casino in HTML/CSS/JS",
+      "name": "mystery-explorer",
+      "url": "https://github.com/ashmeetsinghcool",
+      "description": "Small tools and scripts for curious minds",
       "language": "JavaScript",
-      "tags": ["game", "frontend", "fun"]
+      "tags": ["exploration", "tools", "ideas"]
     },
     {
-      "name": "techmelify",
-      "url": "https://github.com/techmelify/techmelify",
-      "description": "GitHub profile README made of squares",
+      "name": "cool-stuff",
+      "url": "https://github.com/ashmeetsinghcool",
+      "description": "Random cool things I'm building",
+      "language": "Python",
+      "tags": ["side-projects", "fun", "building"]
+    },
+    {
+      "name": "ashmeetsinghcool",
+      "url": "https://github.com/ashmeetsinghcool/ashmeetsinghcool",
+      "description": "Animated black & blue GitHub profile cards",
       "language": "SVG",
       "tags": ["profile", "readme", "svg"]
     }
   ],
   "links": {
+    "github": "https://github.com/ashmeetsinghcool",
+    "linkedin": "https://linkedin.com/",
     "instagram": "https://instagram.com/",
-    "github": "https://github.com/techmelify",
-    "linkedin": "https://www.linkedin.com/in/melina-mitsioni",
     "email": "mailto:"
   },
-  "accent": "red"
+  "accent": "blackblue"
 }
