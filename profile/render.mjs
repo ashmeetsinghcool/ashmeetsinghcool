@@ -246,7 +246,19 @@ async function renderStack(mode) {
     'kubernetes': 'siKubernetes',
     'go': 'siGo',
     'rust': 'siRust',
-    'github': 'siGithub'
+    'github': 'siGithub',
+    'html': 'siHtml5',
+    'css': 'siCss',
+    'bash': 'siGnubash',
+    'sql': 'siMysql',
+    'react': 'siReact',
+    'node.js': 'siNodedotjs',
+    'nodejs': 'siNodedotjs',
+    'typescript': 'siTypescript',
+    'java': 'siOpenjdk',
+    'c++': 'siCplusplus',
+    'php': 'siPhp',
+    'mongodb': 'siMongodb'
   };
 
   tools.forEach((tool, i) => {
