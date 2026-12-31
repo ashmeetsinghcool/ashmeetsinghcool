@@ -1,0 +1,79 @@
+{
+  "username": "techmelify",
+  "shortName": "MELINA",
+  "role": "Cybersecurity engineer & builder of detection tools",
+  "location": "Greece",
+  "about": [
+    {
+      "message": "Building vigil-tde – real-time threat detection engine",
+      "date": "2026-12-26"
+    },
+    {
+      "message": "Shipping cybersecurity-projects (70 original labs)",
+      "date": "2026-11-20"
+    },
+    {
+      "message": "Launched grand-line-casino (One Piece play-money casino)",
+      "date": "2026-12-11"
+    },
+    {
+      "message": "Started the GitHub journey",
+      "date": "2026-09-09"
+    }
+  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "FastAPI",
+    "Docker",
+    "Linux",
+    "Git",
+    "Wireshark",
+    "Elasticsearch",
+    "Ubuntu",
+    "YAML",
+    "PostgreSQL",
+    "Nginx",
+    "Kubernetes",
+    "Go",
+    "Rust",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "vigil-tde",
+      "url": "https://github.com/techmelify/vigil-tde",
+      "description": "Real-time Threat Detection Engine with YAML rules",
+      "language": "Python",
+      "tags": ["siem", "detection", "fastapi"]
+    },
+    {
+      "name": "cybersecurity-projects",
+      "url": "https://github.com/techmelify/cybersecurity-projects",
+      "description": "70 original cybersecurity labs built in tier order",
+      "language": "Python",
+      "tags": ["labs", "security", "learning"]
+    },
+    {
+      "name": "grand-line-casino",
+      "url": "https://github.com/techmelify/grand-line-casino",
+      "description": "One Piece play-money casino in HTML/CSS/JS",
+      "language": "JavaScript",
+      "tags": ["game", "frontend", "fun"]
+    },
+    {
+      "name": "techmelify",
+      "url": "https://github.com/techmelify/techmelify",
+      "description": "GitHub profile README made of squares",
+      "language": "SVG",
+      "tags": ["profile", "readme", "svg"]
+    }
+  ],
+  "links": {
+    "instagram": "https://instagram.com/",
+    "github": "https://github.com/techmelify",
+    "linkedin": "https://www.linkedin.com/in/melina-mitsioni",
+    "email": "mailto:"
+  },
+  "accent": "red"
+}
